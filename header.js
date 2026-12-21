@@ -53,9 +53,6 @@
   const compareActive = hasActiveIn(COMPARE) ? ' has-active' : '';
 
   const html = `
-<div class="md-disclosure">
-  <strong>Advertiser Disclosure:</strong> MoneyDecoded may earn a commission when you click affiliate links. This does not affect our editorial independence or the rates shown.
-</div>
 <header class="md-header">
   <div class="md-header-inner">
     <a href="https://tools.moneydecoded.net/" class="md-logo">Money<span>Decoded</span></a>
